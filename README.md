@@ -1,4 +1,4 @@
-# MID-AI
+# Papier-AI
 
 ## An AI that processes documents
 
@@ -7,7 +7,7 @@ This artificial intelligence will read any document up to a 1000 pages.
 User -------> App -----
                       |
                       |
-                   MID-AI
+                   Papier-AI
                       |
                       |
 User <------- App <----

@@ -4,7 +4,9 @@ import classnames from "classnames";
 import { TfiReload } from "react-icons/tfi";
 import { Header, Footer } from "./components";
 
-const PUBLISHABLE_KEY = import.meta.env.VITE_CLERK_PUBLISHABLE_KEY;
+// Get Clerk publishable key from environment variables
+// Vite automatically exposes VITE_ prefixed env vars to client
+const PUBLISHABLE_KEY = import.meta.env.VITE_CLERK_PUBLISHABLE_KEY || "";
 
 function AppContent() {
   const [selectedFile, setSelectedFile] = useState(null);
@@ -222,16 +224,38 @@ function AppContent() {
   );
 }
 
-export default function App() {
+function AppWrapper({ children }: { children: React.ReactNode }) {
+  if (!PUBLISHABLE_KEY) {
+    // Fallback when Clerk is not configured - Header will show simple version
+    return (
+      <div className="flex flex-col min-h-screen">
+        <Header />
+        <main className="flex-grow">
+          {children}
+        </main>
+        <Footer />
+      </div>
+    );
+  }
+  
+  // When Clerk key is available, wrap with provider
   return (
     <ClerkProvider publishableKey={PUBLISHABLE_KEY}>
       <div className="flex flex-col min-h-screen">
         <Header />
         <main className="flex-grow">
-          <AppContent />
+          {children}
         </main>
         <Footer />
       </div>
     </ClerkProvider>
+  );
+}
+
+export default function App() {
+  return (
+    <AppWrapper>
+      <AppContent />
+    </AppWrapper>
   );
 }

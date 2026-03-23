@@ -5,7 +5,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
           {/* Brand */}
           <div>
-            <h3 className="font-bold text-lg text-white mb-4">mid-ai</h3>
+            <h3 className="font-bold text-lg text-white mb-4">PapierAI</h3>
             <p className="text-neutral-400 text-sm">
               AI-powered tools for better productivity
             </p>
@@ -76,10 +76,10 @@ export default function Footer() {
         {/* Bottom */}
         <div className="border-t border-neutral-800 pt-8 flex justify-between items-center">
           <p className="text-neutral-400 text-sm">
-            © 2026 mid-ai. All rights reserved.
+            © 2026 papier-ai. All rights reserved.
           </p>
           <p className="text-neutral-400 text-sm">
-            Built with React + Express
+            Vibe-molded by <a  href="https://github.com/yeenab">yeen</a>
           </p>
         </div>
       </div>

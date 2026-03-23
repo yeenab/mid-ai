@@ -13,10 +13,10 @@ export default defineConfig({
   build: {
     outDir: "app/dist",
   },
+  // Explicitly expose environment variables to client
   define: {
-    // Expose environment variables to client
-    "import.meta.env.VITE_CLERK_PUBLISHABLE_KEY": JSON.stringify(
-      process.env.CLERK_PUBLISHABLE_KEY
+    "__VITE_CLERK_PUBLISHABLE_KEY__": JSON.stringify(
+      process.env.VITE_CLERK_PUBLISHABLE_KEY
     ),
   },
 });
