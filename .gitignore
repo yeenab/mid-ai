@@ -145,3 +145,8 @@ vite.config.ts.timestamp-*
 
 # VSCode
 .vscode
+
+/server/generated/prisma
+workspace.code-workspace
+TODO*
+IDEA*

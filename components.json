@@ -16,7 +16,7 @@
     "ui": "@/components/ui",
     "lib": "@/lib",
     "hooks": "@/hooks",
-    "api": "../../api"
+    "server": "../../server"
   },
   "iconLibrary": "lucide"
 }

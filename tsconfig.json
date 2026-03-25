@@ -33,11 +33,6 @@
       "@/styles/*": ["./app/src/styles/*"]
     }
   },
-  "include": [
-    "app/src",
-    "api",
-    "config",
-    "server.ts"
-  ],
+  "include": ["app/src", "server", "config", "server.ts"],
   "exclude": ["node_modules", "dist", "build", "app/dist"]
 }
